@@ -21,7 +21,7 @@ var APPLIS = {
   },
   les_100_canards: {
     nom: "Les 100 canards",
-    url: "https://script.google.com/macros/s/AKfycby7066yH9WXJWORu4sT3ZlGoZ_Ty9lg0Rt8aC5mu6l9pd8EbqgNz62ZV-3pqyd_8Yxf/exec",
+    url: "https://script.google.com/macros/s/AKfycbzeSEmwFKTVBu1TV2RQ8H0M86CA4VVEUQzBp_LmLpgYiv5U8ngAuI4s3E9r3_7VfHCm/exec",
     icone: "les-100-canards/icone.png"
   },
   idees_cadeaux: {
