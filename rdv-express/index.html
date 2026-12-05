@@ -13,7 +13,8 @@
         border-radius: 12px; text-decoration: none; }
   </style>
   <script>
-    var URL_APPLI = "https://script.google.com/macros/s/AKfycbwWDFKKW00ZbkGPDRwlkSkFmgVTHE_lJZkpJM7_7FVA1aaa4dovxZl21Fz1tPpyyZkpjA/exec";
+    var CLE = "rdv_express";
+    var URL_APPLI = APPLIS[CLE].url;
     // Depuis l'écran d'accueil : redirection automatique
     if (window.navigator.standalone) {
       window.location.replace(URL_APPLI);

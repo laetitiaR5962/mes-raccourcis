@@ -13,7 +13,8 @@
         border-radius: 12px; text-decoration: none; }
   </style>
   <script>
-    var URL_APPLI = "https://script.google.com/macros/s/AKfycbzQeUY-0fhL3dtFfFW8X2-djaqGLN6u6qFacrIvu_KtVZEsxxx1en8n--k9i0B0g7bZ/exec";
+    var CLE = "gestion_ordonnances";
+    var URL_APPLI = APPLIS[CLE].url;
     // Depuis l'écran d'accueil : redirection automatique
     if (window.navigator.standalone) {
       window.location.replace(URL_APPLI);
