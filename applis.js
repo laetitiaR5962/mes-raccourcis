@@ -14,6 +14,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbztzQUyqYhhjSwvasMGu3WEtQJg1dwMKOw_8Yw9Aos3uiuHItsIKILeHm2yECkWMIWUIw/exec",
     icone: "suivi-neuro/icone.png"
   },
+  suivi_nephro: {
+    nom: "Suivi nephro",
+    url: "https://script.google.com/macros/s/AKfycbz907k0QNTkGC-p3CO4TuryZT6a1hMJwqRSqZSW9gCxG-4nqwadn7KJPKgVNBDg884wqQ/exec",
+    icone: "suivi-nephro/icone.png"
+  },
   les_100_canards: {
     nom: "Les 100 canards (lecture)",
     url: "https://script.google.com/macros/s/AKfycbz-BRz7yCsSuhjN0bRNz0zEqhzx3zyO-XHOlp2DCKLQtnvAzQ2OTccZcEQXD3BOqXfl/exec",
