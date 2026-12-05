@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RDV express</title>
+  <link rel="apple-touch-icon" href="icone.png">
+  <style>
+    body { font-family: -apple-system, sans-serif; display: flex;
+           flex-direction: column; align-items: center;
+           justify-content: center; height: 100vh; margin: 0; }
+    a { padding: 14px 24px; background: #1a73e8; color: #fff;
+        border-radius: 12px; text-decoration: none; }
+  </style>
+  <script>
+    var CLE = "idees_cadeaux";
+    var URL_APPLI = APPLIS[CLE].url;
+    // Depuis l'écran d'accueil : redirection automatique
+    if (window.navigator.standalone) {
+      window.location.replace(URL_APPLI);
+    }
+  </script>
+</head>
+<body>
+  <p>Ajoute cette page à l'écran d'accueil, puis ouvre-la depuis l'icône.</p>
+  <a href="#" onclick="location.href=URL_APPLI">Ouvrir l'appli</a>
+</body>
+</html>

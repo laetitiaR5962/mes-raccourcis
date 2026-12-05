@@ -9,9 +9,39 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbwWDFKKW00ZbkGPDRwlkSkFmgVTHE_lJZkpJM7_7FVA1aaa4dovxZl21Fz1tPpyyZkpjA/exec",
     icone: "gestion-ordonnances/icone.png"
   },
+  suivi_neuro: {
+    nom: "Suivi neuro",
+    url: "https://script.google.com/macros/s/AKfycbztzQUyqYhhjSwvasMGu3WEtQJg1dwMKOw_8Yw9Aos3uiuHItsIKILeHm2yECkWMIWUIw/exec",
+    icone: "suivi-neuro/icone.png"
+  },
   les_100_canards: {
     nom: "Les 100 canards (lecture)",
     url: "https://script.google.com/macros/s/AKfycbyUWb75Vbcpzju9rZ15rS3ey7n4mO3HpLv773zsN-MOe1PtWgqd47Z2K30jrmmoGl80/exec",
     icone: "les-100-canards/icone.png"
+  },
+  idees_cadeaux: {
+    nom: "Idées cadeaux",
+    url: "https://script.google.com/macros/s/AKfycby5eo1qsxK84NrbQLvOTllK3kXzt1zHfXQ3Xc7vYOL6BibbIyPxsTYYsR9vUYFU0FBVWA/exec",
+    icone: "idees-cadeaux/icone.png"
+  },
+  cartes_ce: {
+    nom: "Cartes CE",
+    url: "https://script.google.com/macros/s/AKfycbw2xMFqiHtzFZGuxHFAwFhBRIGX3KtqJbiIGFc9sJOtXYuQETkSdIO0ug9sR-67GjGC/exec",
+    icone: "cartes-ce/icone.png"
+  },
+  suivi_monnaie: {
+    nom: "Suivi monnaie",
+    url: "https://script.google.com/macros/s/AKfycbwHyhqZjLd7gHGEcdwfCbsobsJjie5YrXWRtsEgI7H8mKsWcUZPQycH553NVuB9Uhpq/exec",
+    icone: "suivi-monnaie/icone.png"
+  },
+  virements_fin_mois: {
+    nom: "Virements fin de mois",
+    url: "https://script.google.com/macros/s/AKfycbzrAzwlwyr6S_Tcnm-iAYuwf8S2gXgy358_G2JVbuJDQ1thT2J8dIQbNFzfwRix-gXZ/exec",
+    icone: "virements-fin-mois/icone.png"
+  },
+  suivi_sport: {
+    nom: "Suivi sport",
+    url: "https://script.google.com/macros/s/AKfycbw9mLTyRS5f3HzlXVd1fULIoH_kNLT44ohc8FOQr9WrsyO-0iPYBRdUH4c8NzCtlygm/exec",
+    icone: "suivi-sport/icone.png"
   }
 };
