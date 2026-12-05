@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Mes applis</title>
+  <link rel="apple-touch-icon" href="icone-menu.png">
+  <style>
+    :root { --fond: #f2f2f7; --texte: #1c1c1e; --carte: #fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fond: #000; --texte: #f2f2f7; --carte: #1c1c1e; }
+    }
+    body { margin: 0; padding: 24px 16px; background: var(--fond); color: var(--texte);
+           font-family: -apple-system, sans-serif; }
+    h1 { font-size: 1.4rem; text-align: center; margin: 0 0 24px; }
+    .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+              gap: 16px; max-width: 600px; margin: 0 auto; }
+    a { display: flex; flex-direction: column; align-items: center; gap: 8px;
+        padding: 16px 8px; background: var(--carte); border-radius: 16px;
+        color: var(--texte); text-decoration: none; font-size: 0.9rem; text-align: center; }
+    img { width: 64px; height: 64px; border-radius: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Mes applis</h1>
+  <div class="grille">
+    <a href="rdv-express/index.html">
+      <img src="rdv-express/index.html" alt="">Calendrier
+    </a>
+  </div>
+</body>
+</html>
