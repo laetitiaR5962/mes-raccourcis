@@ -27,14 +27,16 @@
   <h1>Mes applis</h1>
   <div class="grille" id="grille"></div>
   <script>
-    var grille = document.getElementById("grille");
-    Object.keys(APPLIS).forEach(function (cle) {
-      var a = APPLIS[cle];
-      var lien = document.createElement("a");
-      lien.href = a.url;
-      lien.innerHTML = '<img src="' + a.icone + '" alt="">' + a.nom;
-      grille.appendChild(lien);
+    document.addEventListener("DOMContentLoaded", function () {
+        var grille = document.querySelector(".grille");
+        Object.keys(APPLIS).forEach(function (cle) {
+        var a = APPLIS[cle];
+        var lien = document.createElement("a");
+        lien.href = a.url;
+        lien.innerHTML = '<img src="' + a.icone + '" alt="">' + a.nom;
+        grille.appendChild(lien);
+        });
     });
-  </script>
+    </script>
 </body>
 </html>
