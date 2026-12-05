@@ -20,7 +20,7 @@ var APPLIS = {
     icone: "suivi-nephro/icone.png"
   },
   les_100_canards: {
-    nom: "Les 100 canards (lecture)",
+    nom: "Les 100 canards",
     url: "https://script.google.com/macros/s/AKfycbz-BRz7yCsSuhjN0bRNz0zEqhzx3zyO-XHOlp2DCKLQtnvAzQ2OTccZcEQXD3BOqXfl/exec",
     icone: "les-100-canards/icone.png"
   },
