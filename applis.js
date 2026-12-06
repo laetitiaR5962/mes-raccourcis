@@ -49,6 +49,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbxEbTArRkDqm-jUZ8PqpVDyynq7W54YyS_jBAyldjJScekjezJ9DJgBR3pfSfyzUtN7/exec",
     icone: "avances-enfants/icone.png"
   },
+  suivi_randos: {
+    nom: "Suivi inscriptions randonnées",
+    url: "https://script.google.com/macros/s/AKfycbxSNfbZE1RLfd5Y37o_E36_WkK9ew14O29NUaf7QpOs2J67e6pEbooGbZ1wZ3Cw8oQ7/exec",
+    icone: "suivi-randos/icone.png"
+  },
   suivi_sport: {
     nom: "Suivi sport",
     url: "https://script.google.com/macros/s/AKfycbw9mLTyRS5f3HzlXVd1fULIoH_kNLT44ohc8FOQr9WrsyO-0iPYBRdUH4c8NzCtlygm/exec",
