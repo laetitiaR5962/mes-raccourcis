@@ -51,7 +51,7 @@ var APPLIS = {
   },
   suivi_randos: {
     nom: "Suivi inscriptions randonnées",
-    url: "https://script.google.com/macros/s/AKfycbxSNfbZE1RLfd5Y37o_E36_WkK9ew14O29NUaf7QpOs2J67e6pEbooGbZ1wZ3Cw8oQ7/exec",
+    url: "https://script.google.com/macros/s/AKfycbzYYJ3KsdVnrEQ_5y5swIjpo0IOpQ74ojbRitb-npNLKh1yPrVvFJSEFsd7HZgQOV8c/exec",
     icone: "suivi-randos/icone.png"
   },
   suivi_sport: {
