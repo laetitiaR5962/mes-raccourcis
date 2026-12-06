@@ -57,6 +57,10 @@ Les Google App Script ne sont utilisables, pour la plupart, que par la propriét
 
 - Enregistrement des dépenses en liquide ou multi-support (carte bancaire + ticket resto, ...)
 
+### Avances enfants
+
+- Permet de tenir les comptes quand j'avance de l'argent aux enfants ou quanc c'est l'inverse
+
 ### Suivi nephro
 
 - Fichier médical personnel
