@@ -4,6 +4,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbwWDFKKW00ZbkGPDRwlkSkFmgVTHE_lJZkpJM7_7FVA1aaa4dovxZl21Fz1tPpyyZkpjA/exec",
     icone: "rdv-express/icone.png"
   },
+  suivi_rdv: {
+    nom: "Suivi des RDV à prendre",
+    url: "https://script.google.com/macros/s/AKfycbyjrDrQE2n53mbwHZsxkBl0wEKp4oMVvuoDUY-Aga3q5ZBoPBxKisuSeED6LIzbFUDr/exec",
+    icone: "suivi-rdv/icone.png"
+  },
   gestion_ordonnances: {
     nom: "Gestion des ordonnances",
     url: "https://script.google.com/macros/s/AKfycbzQeUY-0fhL3dtFfFW8X2-djaqGLN6u6qFacrIvu_KtVZEsxxx1en8n--k9i0B0g7bZ/exec",
