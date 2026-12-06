@@ -44,6 +44,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbzrAzwlwyr6S_Tcnm-iAYuwf8S2gXgy358_G2JVbuJDQ1thT2J8dIQbNFzfwRix-gXZ/exec",
     icone: "virements-fin-mois/icone.png"
   },
+  avances_enfants: {
+    nom: "Suivi avances enfants",
+    url: "https://script.google.com/macros/s/AKfycbzmrZFjl40uBlK6LT7n6ggBwBThyluqbAp1zJDx6eNfe513thOvQBJNPQL-ifOPYwN7/exec",
+    icone: "avances-enfants/icone.png"
+  },
   suivi_sport: {
     nom: "Suivi sport",
     url: "https://script.google.com/macros/s/AKfycbw9mLTyRS5f3HzlXVd1fULIoH_kNLT44ohc8FOQr9WrsyO-0iPYBRdUH4c8NzCtlygm/exec",
