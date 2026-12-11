@@ -63,5 +63,10 @@ var APPLIS = {
     nom: "Suivi sport",
     url: "https://script.google.com/macros/s/AKfycbw9mLTyRS5f3HzlXVd1fULIoH_kNLT44ohc8FOQr9WrsyO-0iPYBRdUH4c8NzCtlygm/exec",
     icone: "suivi-sport/icone.png"
+  },
+  recettes: {
+    nom: "Recettes",
+    url: "https://laetitiar5962.github.io/recettes/#/",
+    icone: "recettes/icone.png"
   }
 };
