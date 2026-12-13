@@ -1,4 +1,9 @@
 var APPLIS = {
+  suivi_conges: {
+    nom: "Suivi congés",
+    url: "https://script.google.com/macros/s/AKfycbzNWG350TQDzOezFvo7VflEnSbmkgYxA9zmNoCsZo11JmBtmScVJX6ZCvH1HWvCfMkg/exec",
+    icone: "suivi-conges/icone.png"
+  },
   rdv_express: {
     nom: "RDV express",
     url: "https://script.google.com/macros/s/AKfycbwWDFKKW00ZbkGPDRwlkSkFmgVTHE_lJZkpJM7_7FVA1aaa4dovxZl21Fz1tPpyyZkpjA/exec",
@@ -68,5 +73,15 @@ var APPLIS = {
     nom: "Recettes",
     url: "https://laetitiar5962.github.io/recettes/#/",
     icone: "recettes/icone.png"
+  },
+  films: {
+    nom: "Films",
+    url: "https://script.google.com/macros/s/AKfycby0hbA7TlUvjaa-VZ6-rvCBAkwOJVUJzk8JEJ0_UjIwHOlX0JN17Q6AOpZtYY-OHg5LFA/exec",
+    icone: "films/icone.png"
+  },
+  jeux_de_societe: {
+    nom: "Jeux de société",
+    url: "https://script.google.com/macros/s/AKfycbx0oM1WvbHpLSyvgzFjU8VLsvPTCQJM7Uk3kXPygZtuNCT3JvCiYslMbVCY3sK-B-2exQ/exec",
+    icone: "jeux-de-societe/icone.png"
   }
 };
