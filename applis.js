@@ -4,6 +4,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbzNWG350TQDzOezFvo7VflEnSbmkgYxA9zmNoCsZo11JmBtmScVJX6ZCvH1HWvCfMkg/exec",
     icone: "suivi-conges/icone.png"
   },
+  guide_rh: {
+    nom: "Guide RH",
+    url: "https://script.google.com/macros/s/AKfycbxaKo7Iprkx9gx1E463hWbMarUKVKJZuaZoViYmPDa1x803Qij2q20Kk9dBmn2gFA_ojw/exec",
+    icone: "guide-rh/icone.png"
+  },
   rdv_express: {
     nom: "RDV express",
     url: "https://script.google.com/macros/s/AKfycbwWDFKKW00ZbkGPDRwlkSkFmgVTHE_lJZkpJM7_7FVA1aaa4dovxZl21Fz1tPpyyZkpjA/exec",
