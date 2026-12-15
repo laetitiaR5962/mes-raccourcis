@@ -88,5 +88,10 @@ var APPLIS = {
     nom: "Jeux de société",
     url: "https://script.google.com/macros/s/AKfycbx0oM1WvbHpLSyvgzFjU8VLsvPTCQJM7Uk3kXPygZtuNCT3JvCiYslMbVCY3sK-B-2exQ/exec",
     icone: "jeux-de-societe/icone.png"
+  },
+  checklist_vacances: {
+    nom: "Checklists de vacances",
+    url: "https://script.google.com/macros/s/AKfycbxEjbklwqodcrcPg0DhRS5cCrEUXJUQgm8CbzZAA1E8Djhm552P1kSIGfiQwG3t9GJ8Cg/exec",
+    icone: "checklist-vacances/icone.png"
   }
 };
