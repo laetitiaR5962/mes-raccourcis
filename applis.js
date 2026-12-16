@@ -78,7 +78,7 @@ var APPLIS = {
     categorie: "Argent"
   },
   suivi_randos: {
-    nom: "Suivi inscriptions randonnées",
+    nom: "Suivi inscriptions",
     url: "https://script.google.com/macros/s/AKfycbzYYJ3KsdVnrEQ_5y5swIjpo0IOpQ74ojbRitb-npNLKh1yPrVvFJSEFsd7HZgQOV8c/exec",
     icone: "suivi-randos/icone.png",
     categorie: "Loisirs"
@@ -108,7 +108,7 @@ var APPLIS = {
     categorie: "Loisirs"
   },
   checklist_vacances: {
-    nom: "Checklists de vacances",
+    nom: "Checklists vacances",
     url: "https://script.google.com/macros/s/AKfycbxEjbklwqodcrcPg0DhRS5cCrEUXJUQgm8CbzZAA1E8Djhm552P1kSIGfiQwG3t9GJ8Cg/exec",
     icone: "checklist-vacances/icone.png",
     categorie: "Loisirs"
