@@ -17,12 +17,23 @@
     h1 { font-size: 1.4rem; text-align: center; margin: 0 0 8px; }
     details { max-width: 600px; margin: 0 auto; }
     summary { font-weight: 600; padding: 9px 0; cursor: pointer; }
-    .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+    .grille { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
               gap: 6px; padding-bottom: 6px; }
     a { display: flex; flex-direction: column; align-items: center; gap: 4px;
         padding: 8px 4px; background: var(--carte); border-radius: 12px;
         color: var(--texte); text-decoration: none; font-size: 0.72rem; text-align: center; }
     img { width: 44px; height: 44px; border-radius: 10px; }
+    /* deux lignes toujours réservées : toutes les tuiles ont la même hauteur */
+    a span { line-height: 1.25; height: 2.5em; overflow: hidden; overflow-wrap: anywhere; }
+    @media (min-width: 720px) {
+      body { padding: 24px; }
+      h1 { font-size: 1.6rem; margin-bottom: 16px; }
+      details { max-width: 760px; }
+      summary { font-size: 1rem; padding: 12px 0; }
+      .grille { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 5px; }
+      a { gap: 6px; padding: 12px 6px; border-radius: 14px; font-size: 0.8rem; }
+      img { width: 52px; height: 52px; border-radius: 12px; }
+    }
   </style>
   <script src="applis.js"></script>
 </head>
@@ -31,7 +42,7 @@
   <main id="liste"></main>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
-      var ORDRE = ["Utiles", "Professionnel", "Santé", "Argent", "Loisirs"];
+      var ORDRE = ["Utiles", "Professionnel", "Agenda", "Santé", "Événements", "Argent", "Sport", "Loisirs"];
       var CLE = "categorieOuverte";
       var ouverte = "";
       try { ouverte = localStorage.getItem(CLE) || ""; } catch (e) {}
@@ -57,7 +68,7 @@
         groupes[c].forEach(function (a) {
           var lien = document.createElement("a");
           lien.href = a.url;
-          lien.innerHTML = '<img src="' + a.icone + '" alt="">' + a.nom;
+          lien.innerHTML = '<img src="' + a.icone + '" alt=""><span>' + a.nom + '</span>';
           grille.appendChild(lien);
         });
         section.append(titre, grille);
