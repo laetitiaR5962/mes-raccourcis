@@ -93,5 +93,10 @@ var APPLIS = {
     nom: "Checklists de vacances",
     url: "https://script.google.com/macros/s/AKfycbxEjbklwqodcrcPg0DhRS5cCrEUXJUQgm8CbzZAA1E8Djhm552P1kSIGfiQwG3t9GJ8Cg/exec",
     icone: "checklist-vacances/icone.png"
+  },
+  fiche_famille: {
+    nom: "Fiche famille",
+    url: "https://script.google.com/macros/s/AKfycbyd0wDWLGkpLpA4yS0htqc8FH9XulaCoXDUAeO6Y9EKLxdUwVqQgTT4qkTkfx87tkEFyg/exec",
+    icone: "fiche-famille/icone.png"
   }
 };
