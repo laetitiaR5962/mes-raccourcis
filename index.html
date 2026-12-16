@@ -12,32 +12,63 @@
     @media (prefers-color-scheme: dark) {
       :root { --fond: #000; --texte: #f2f2f7; --carte: #1c1c1e; }
     }
-    body { margin: 0; padding: 24px 16px; background: var(--fond); color: var(--texte);
+    body { margin: 0; padding: 12px 12px; background: var(--fond); color: var(--texte);
            font-family: -apple-system, sans-serif; }
-    h1 { font-size: 1.4rem; text-align: center; margin: 0 0 24px; }
-    .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
-              gap: 16px; max-width: 600px; margin: 0 auto; }
-    a { display: flex; flex-direction: column; align-items: center; gap: 8px;
-        padding: 16px 8px; background: var(--carte); border-radius: 16px;
-        color: var(--texte); text-decoration: none; font-size: 0.9rem; text-align: center; }
-    img { width: 64px; height: 64px; border-radius: 14px; }
+    h1 { font-size: 1.4rem; text-align: center; margin: 0 0 8px; }
+    details { max-width: 600px; margin: 0 auto; }
+    summary { font-weight: 600; padding: 9px 0; cursor: pointer; }
+    .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+              gap: 6px; padding-bottom: 6px; }
+    a { display: flex; flex-direction: column; align-items: center; gap: 4px;
+        padding: 8px 4px; background: var(--carte); border-radius: 12px;
+        color: var(--texte); text-decoration: none; font-size: 0.72rem; text-align: center; }
+    img { width: 44px; height: 44px; border-radius: 10px; }
   </style>
   <script src="applis.js"></script>
 </head>
 <body>
   <h1>Mes applis</h1> 
-  <div class="grille" id="grille"></div>
+  <main id="liste"></main>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
-        var grille = document.querySelector(".grille");
-        Object.keys(APPLIS).forEach(function (cle) {
+      var ORDRE = ["Utiles", "Professionnel", "Santé", "Argent", "Loisirs"];
+      var CLE = "categorieOuverte";
+      var ouverte = "";
+      try { ouverte = localStorage.getItem(CLE) || ""; } catch (e) {}
+
+      var groupes = {};
+      Object.keys(APPLIS).forEach(function (cle) {
         var a = APPLIS[cle];
-        var lien = document.createElement("a");
-        lien.href = a.url;
-        lien.innerHTML = '<img src="' + a.icone + '" alt="">' + a.nom;
-        grille.appendChild(lien);
+        var c = a.categorie || "Autres";
+        (groupes[c] = groupes[c] || []).push(a);
+      });
+
+      var inconnues = Object.keys(groupes).filter(function (c) { return ORDRE.indexOf(c) < 0; }).sort();
+      ORDRE.concat(inconnues).forEach(function (c) {
+        if (!groupes[c]) return;
+        var section = document.createElement("details");
+        section.name = "categories";
+        section.setAttribute("name", "categories");
+        section.open = c === ouverte;
+        var titre = document.createElement("summary");
+        titre.textContent = c;
+        var grille = document.createElement("div");
+        grille.className = "grille";
+        groupes[c].forEach(function (a) {
+          var lien = document.createElement("a");
+          lien.href = a.url;
+          lien.innerHTML = '<img src="' + a.icone + '" alt="">' + a.nom;
+          grille.appendChild(lien);
         });
+        section.append(titre, grille);
+        section.addEventListener("toggle", function () {
+          if (section.open) ouverte = c;
+          else if (ouverte === c) ouverte = "";
+          try { localStorage.setItem(CLE, ouverte); } catch (e) {}
+        });
+        document.getElementById("liste").appendChild(section);
+      });
     });
-    </script>
+  </script>
 </body>
 </html>
