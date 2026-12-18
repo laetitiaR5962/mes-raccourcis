@@ -118,5 +118,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbyd0wDWLGkpLpA4yS0htqc8FH9XulaCoXDUAeO6Y9EKLxdUwVqQgTT4qkTkfx87tkEFyg/exec",
     icone: "fiche-famille/icone.png",
     categorie: "Utiles"
+  },
+  banxup: {
+    nom: "Banxup",
+    url: "https://script.google.com/macros/s/AKfycbwPecwTRzS8YkT2S0-jRmUeqDBwwkyeOGqFV4Su9jZc2usL3LmmIQxEEBM1Gf4OKqxxmw/exec",
+    icone: "banxup/icone.png",
+    categorie: "Argent"
   }
 };
