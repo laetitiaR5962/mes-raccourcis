@@ -124,5 +124,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbwPecwTRzS8YkT2S0-jRmUeqDBwwkyeOGqFV4Su9jZc2usL3LmmIQxEEBM1Gf4OKqxxmw/exec",
     icone: "banxup/icone.png",
     categorie: "Argent"
+  },
+  tableau_electrique: {
+    nom: "Tableau électrique",
+    url: "https://script.google.com/macros/s/AKfycbyi4qFxClUOykw7pwF_pkL7nMZxkL7Tz7f3FmiM6KgXsfsWZI7mHUV0OOKLBLvejhvy/exec",
+    icone: "tableau-electrique/icone.png",
+    categorie: "Utiles"
   }
 };
