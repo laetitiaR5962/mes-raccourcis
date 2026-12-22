@@ -130,5 +130,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbyi4qFxClUOykw7pwF_pkL7nMZxkL7Tz7f3FmiM6KgXsfsWZI7mHUV0OOKLBLvejhvy/exec",
     icone: "tableau-electrique/icone.png",
     categorie: "Utiles"
+  },
+  suivi_ventes: {
+    nom: "Suivi des ventes",
+    url: "https://laetitiar5962.github.io/ventes/",
+    icone: "suivi-ventes/icone.png",
+    categorie: "Argent"
   }
 };
