@@ -136,5 +136,11 @@ var APPLIS = {
     url: "https://laetitiar5962.github.io/ventes/",
     icone: "suivi-ventes/icone.png",
     categorie: "Argent"
+  },
+  idees_sortie: {
+    nom: "Idées de sortie",
+    url: "https://script.google.com/macros/s/AKfycbwuS3zuklbwK-45iSaxz5qIMh81Wmw9RSmvWUNtzJutA-PkMjUwl302DUzmmEkvyxMl/exec",
+    icone: "idees-sortie/icone.png",
+    categorie: "Loisirs"
   }
 };
