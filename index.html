@@ -4,66 +4,108 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="color-scheme" content="light dark" />
     <title>Mes applis</title>
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="icone-menu.png" />
     <style>
       :root {
-        --fond: #f2f2f7;
-        --texte: #1c1c1e;
+        --fond: #eef0f8;
+        --texte: #1d1f33;
+        --doux: #686b85;
         --carte: #fff;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --fond: #000;
-          --texte: #f2f2f7;
-          --carte: #1c1c1e;
+          --fond: #0e0f1a;
+          --texte: #eff0fa;
+          --doux: #a0a3bd;
+          --carte: #1b1d2e;
         }
       }
+      * { box-sizing: border-box; }
       body {
         margin: 0;
-        padding: 12px 12px;
+        min-height: 100vh;
+        padding: calc(16px + env(safe-area-inset-top)) 12px calc(20px + env(safe-area-inset-bottom));
         background: var(--fond);
         color: var(--texte);
-        font-family: -apple-system, sans-serif;
+        font-family: ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", sans-serif;
       }
-      h1 {
-        font-size: 1.4rem;
-        text-align: center;
-        margin: 0 0 8px;
-      }
+      header, main { max-width: 600px; margin: 0 auto; }
+      header { padding: 0 4px 16px; }
+      h1 { margin: 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; }
+      header p { margin: 2px 0 0; color: var(--doux); }
+
       details {
-        max-width: 600px;
-        margin: 0 auto;
+        --teinte: #6366f1;
+        margin-bottom: 10px;
+        background: var(--carte);
+        background: color-mix(in srgb, var(--teinte) 9%, var(--carte));
+        border-radius: 20px;
       }
       summary {
-        font-weight: 600;
-        padding: 9px 0;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 56px;
+        padding: 10px 14px;
+        border-radius: 20px;
+        font-weight: 700;
+        font-size: 1.05rem;
         cursor: pointer;
+        list-style: none;
+        -webkit-tap-highlight-color: transparent;
       }
+      summary::-webkit-details-marker { display: none; }
+      .pastille { width: 12px; height: 28px; border-radius: 6px; background: var(--teinte); }
+      .nom { flex: 1; }
+      .apercu { display: flex; }
+      .apercu img {
+        width: 28px;
+        height: 28px;
+        margin-left: -7px;
+        border-radius: 8px;
+        border: 2px solid var(--carte);
+      }
+      details[open] .apercu { display: none; }
+      .chevron {
+        width: 8px;
+        height: 8px;
+        margin: 0 4px;
+        border-right: 2px solid var(--doux);
+        border-bottom: 2px solid var(--doux);
+        transform: rotate(45deg);
+        transition: transform 0.2s;
+      }
+      details[open] .chevron { transform: rotate(225deg); }
+
       .grille {
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 6px;
-        padding-bottom: 6px;
+        gap: 4px;
+        padding: 0 6px 10px;
       }
       a {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 4px;
-        padding: 8px 4px;
-        background: var(--carte);
-        border-radius: 12px;
+        gap: 6px;
+        padding: 8px 2px;
+        border-radius: 16px;
         color: var(--texte);
         text-decoration: none;
         font-size: 0.72rem;
         text-align: center;
+        transition: background 0.15s, transform 0.15s;
       }
-      img {
-        width: 44px;
-        height: 44px;
-        border-radius: 10px;
+      a:active { transform: scale(0.93); }
+      a:focus-visible, summary:focus-visible { outline: 3px solid var(--teinte); outline-offset: -3px; }
+      a img {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        box-shadow: 0 5px 12px -4px color-mix(in srgb, var(--teinte) 60%, transparent);
       }
       /* deux lignes toujours réservées : toutes les tuiles ont la même hauteur */
       a span {
@@ -72,51 +114,64 @@
         overflow: hidden;
         overflow-wrap: anywhere;
       }
-      @media (min-width: 720px) {
-        body {
-          padding: 24px;
-        }
-        h1 {
-          font-size: 1.6rem;
-          margin-bottom: 16px;
-        }
-        details {
-          max-width: 760px;
-        }
-        summary {
-          font-size: 1rem;
-          padding: 12px 0;
-        }
-        .grille {
-          grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-          gap: 5px;
-        }
-        a {
-          gap: 6px;
-          padding: 12px 6px;
-          border-radius: 14px;
-          font-size: 0.8rem;
-        }
-        img {
-          width: 52px;
-          height: 52px;
-          border-radius: 12px;
-        }
+
+      /* ordinateur : tout est visible, les catégories se rangent en colonnes */
+      @media (min-width: 900px) {
+        body { padding: 36px 32px; }
+        header, main { max-width: 1180px; }
+        header { padding-bottom: 24px; }
+        h1 { font-size: 2.6rem; }
+        main { columns: 340px; column-gap: 16px; }
+        details { break-inside: avoid; margin-bottom: 16px; }
+        summary { cursor: default; font-size: 1.15rem; }
+        .apercu, .chevron { display: none; }
+        .grille { padding: 0 10px 14px; }
+        a { font-size: 0.78rem; }
+        a:hover { background: var(--carte); transform: translateY(-3px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
       }
     </style>
     <script src="applis.js"></script>
   </head>
   <body>
-    <h1>Mes applis</h1>
+    <header>
+      <h1 id="salut">Mes applis</h1>
+      <p id="date"></p>
+    </header>
     <main id="liste"></main>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         var ORDRE = ["Utiles", "Professionnel", "Agenda", "Santé", "Événements", "Argent", "Sport", "Loisirs"];
+        var TEINTES = {
+          "Utiles": "#3b82f6", "Professionnel": "#64748b", "Agenda": "#ef4444", "Santé": "#10b981",
+          "Événements": "#ec4899", "Argent": "#f59e0b", "Sport": "#06b6d4", "Loisirs": "#8b5cf6"
+        };
         var CLE = "categorieOuverte";
         var ouverte = "";
         try {
           ouverte = localStorage.getItem(CLE) || "";
         } catch (e) {}
+
+        var maintenant = new Date();
+        var heure = maintenant.getHours();
+        document.getElementById("salut").textContent = heure >= 18 || heure < 5 ? "Bonsoir" : "Bonjour";
+        var jour = maintenant.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+        document.getElementById("date").textContent = jour.charAt(0).toUpperCase() + jour.slice(1);
+
+        function creer(balise, classe, texte) {
+          var el = document.createElement(balise);
+          if (classe) el.className = classe;
+          if (texte) el.textContent = texte;
+          return el;
+        }
+        function icone(a) {
+          var img = creer("img");
+          img.src = a.icone;
+          img.alt = "";
+          return img;
+        }
 
         var groupes = {};
         Object.keys(APPLIS).forEach(function (cle) {
@@ -125,38 +180,52 @@
           (groupes[c] = groupes[c] || []).push(a);
         });
 
+        var ordinateur = window.matchMedia("(min-width: 900px)");
+        var sections = [];
         var inconnues = Object.keys(groupes)
           .filter(function (c) {
             return ORDRE.indexOf(c) < 0;
           })
           .sort();
+
         ORDRE.concat(inconnues).forEach(function (c) {
           if (!groupes[c]) return;
-          var section = document.createElement("details");
-          section.name = "categories";
-          section.setAttribute("name", "categories");
-          section.open = c === ouverte;
-          var titre = document.createElement("summary");
-          titre.textContent = c;
-          var grille = document.createElement("div");
-          grille.className = "grille";
-          groupes[c].forEach(function (a) {
-            var lien = document.createElement("a");
-            lien.target = "_blank;"
+          var section = creer("details");
+          if (TEINTES[c]) section.style.setProperty("--teinte", TEINTES[c]);
+          var titre = creer("summary");
+          var apercu = creer("span", "apercu");
+          var grille = creer("div", "grille");
+          groupes[c].forEach(function (a, i) {
+            if (i < 3) apercu.appendChild(icone(a));
+            var lien = creer("a");
             lien.href = a.url;
-            lien.innerHTML = '<img src="' + a.icone + '" alt=""><span>' + a.nom + "</span>";
+            lien.target = "_blank";
+            lien.rel = "noopener";
+            lien.append(icone(a), creer("span", "", a.nom));
             grille.appendChild(lien);
           });
-          section.append(titre, grille);
-          section.addEventListener("toggle", function () {
-            if (section.open) ouverte = c;
-            else if (ouverte === c) ouverte = "";
+          titre.append(creer("span", "pastille"), creer("span", "nom", c), apercu, creer("span", "chevron"));
+          titre.addEventListener("click", function (ev) {
+            ev.preventDefault();
+            if (ordinateur.matches) return;
+            ouverte = section.open ? "" : c;
             try {
               localStorage.setItem(CLE, ouverte);
             } catch (e) {}
+            afficher();
           });
+          section.append(titre, grille);
+          sections.push({ nom: c, el: section });
           document.getElementById("liste").appendChild(section);
         });
+
+        function afficher() {
+          sections.forEach(function (s) {
+            s.el.open = ordinateur.matches || s.nom === ouverte;
+          });
+        }
+        ordinateur.addEventListener("change", afficher);
+        afficher();
       });
     </script>
   </body>
