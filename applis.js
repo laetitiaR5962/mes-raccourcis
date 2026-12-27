@@ -142,5 +142,11 @@ var APPLIS = {
     url: "https://script.google.com/macros/s/AKfycbwuS3zuklbwK-45iSaxz5qIMh81Wmw9RSmvWUNtzJutA-PkMjUwl302DUzmmEkvyxMl/exec",
     icone: "idees-sorties/icone.png",
     categorie: "Loisirs"
+  },
+  rapports_annuels: {
+    nom: "Rapports annuels",
+    url: "https://script.google.com/macros/s/AKfycbyIPV7EJK1Obf_PhpCk7wOaTRtfP9O-7wo30XIGrKNuXfzkFXL4k-CzJRGGZG4AY1E-/exec",
+    icone: "rapports-annuels/icone.png",
+    categorie: "Argent"
   }
 };
