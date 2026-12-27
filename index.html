@@ -28,7 +28,6 @@
         margin: 0;
         min-height: 100vh;
         padding: calc(16px + env(safe-area-inset-top)) 12px calc(20px + env(safe-area-inset-bottom));
-        background: var(--fond);
         color: var(--texte);
         font-family: ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", sans-serif;
       }
@@ -121,11 +120,12 @@
         header, main { max-width: 1180px; }
         header { padding-bottom: 24px; }
         h1 { font-size: 2.6rem; }
-        main { columns: 340px; column-gap: 16px; }
-        details { break-inside: avoid; margin-bottom: 16px; }
+        /* chaque bloc a une largeur selon son nombre d'applis, puis s'étire pour remplir sa ligne */
+        main { display: flex; flex-wrap: wrap; align-items: stretch; gap: 16px; }
+        details { flex: var(--nombre) 1 calc(var(--nombre) * 112px + 20px); min-width: 0; order: var(--rang); margin: 0; }
         summary { cursor: default; font-size: 1.15rem; }
         .apercu, .chevron { display: none; }
-        .grille { padding: 0 10px 14px; }
+        .grille { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); padding: 0 6px 14px; }
         a { font-size: 0.78rem; }
         a:hover { background: var(--carte); transform: translateY(-3px); }
       }
@@ -146,7 +146,7 @@
         var ORDRE = ["Utiles", "Professionnel", "Agenda", "Santé", "Événements", "Argent", "Sport", "Loisirs"];
         var TEINTES = {
           "Utiles": "#3b82f6", "Professionnel": "#64748b", "Agenda": "#ef4444", "Santé": "#10b981",
-          "Événements": "#ec4899", "Argent": "#f59e0b", "Sport": "#06b6d4", "Loisirs": "#8b5cf6"
+          "Événements": "#ec4899", "Argent": "#f59e0b", "Sport": "#06b6d4", "Loisirs": "#8b5cf6", "Travail": "#64748b"
         };
         var CLE = "categorieOuverte";
         var ouverte = "";
@@ -192,6 +192,9 @@
           if (!groupes[c]) return;
           var section = creer("details");
           if (TEINTES[c]) section.style.setProperty("--teinte", TEINTES[c]);
+          var petite = groupes[c].length <= 4;
+          section.style.setProperty("--nombre", groupes[c].length);
+          section.style.setProperty("--rang", petite ? 0 : 1);
           var titre = creer("summary");
           var apercu = creer("span", "apercu");
           var grille = creer("div", "grille");
