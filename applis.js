@@ -140,7 +140,7 @@ var APPLIS = {
   idees_sortie: {
     nom: "Idées de sortie",
     url: "https://script.google.com/macros/s/AKfycbwuS3zuklbwK-45iSaxz5qIMh81Wmw9RSmvWUNtzJutA-PkMjUwl302DUzmmEkvyxMl/exec",
-    icone: "idees-sortie/icone.png",
+    icone: "idees-sorties/icone.png",
     categorie: "Loisirs"
   }
 };
